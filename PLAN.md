@@ -15,8 +15,8 @@ Build LLM components from scratch, stdlib for tokenization, numpy from 02 onward
 
 ## Next
 
-- [ ] `09-efficiency/` — quantization, pruning, distillation
-- [ ] `10-eval/` — perplexity, benchmark harness
+- [ ] `09-efficiency/` — quantization, pruning, distillation (library versions already in Hands-OnLLM `07-quantization/`)
+- [ ] `10-eval/` — perplexity, benchmark harness (library versions already in Hands-OnLLM `09-eval/`)
 
 ## Backlog (unscheduled)
 
