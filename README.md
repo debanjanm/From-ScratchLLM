@@ -13,3 +13,15 @@ LLM components built from scratch, one numbered folder per stage. Each file expl
 Setup: `pip install -r requirements.txt` (numpy; tokenization is stdlib-only). Run any file directly: `python3 03-attention/01_scaled_dot_product.py`.
 
 Roadmap: efficiency, eval. See [PLAN.md](PLAN.md).
+
+Practical twin: [Hands-OnLLM](https://github.com/debanjanm/Hands-OnLLM) does each stage with the libraries used in practice (transformers, PEFT, TRL, llama.cpp, vLLM), and each of its files names the file here that it mirrors:
+
+| Stage here | Hands-OnLLM |
+| --- | --- |
+| `01-tokenization/` | `01-tokenizers/` |
+| `02-embeddings/`, `03-attention/`, `04-transformer-block/`, `05-gpt/` | `02-hf-basics/`, `08-serving/01` |
+| `06-training/` | `03-pretraining/` |
+| `07-architectures/` | `04-fine-tuning/04` (encoder classification) |
+| `08-post-training/` | `04-fine-tuning/`, `05-instruction-tuning/`, `06-preference-tuning/` |
+| planned `09-efficiency/` | `07-quantization/` |
+| planned `10-eval/` | `09-eval/` |
